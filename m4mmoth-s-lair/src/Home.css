@@ -1,0 +1,149 @@
+.audio-messages-container {
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.audio-section {
+  width: 120%;
+  margin-bottom: 2rem;
+  padding: 2.5rem 4rem;
+  background-color: #2c2c2c;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.audio-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.section-title {
+  color: #ffffff;
+  border-bottom: 2px solid #404040;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.audio-message {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.audio-message:last-child {
+  margin-bottom: 0;
+}
+
+.audio-message h4 {
+  color: #e0e0e0;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+
+.audio-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+audio {
+  width: 100%;
+  margin-top: 0.5rem;
+  max-width: 800px;
+}
+
+.home-container {
+  min-height: 100vh;
+  margin-top: 22rem;
+  padding-top: 8rem;
+  padding-bottom: 2rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #1a1a1a;
+  padding: 1rem 2rem;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  max-width: 2000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #ffffff;
+  margin: 0;
+}
+
+header button {
+  background-color: #404040;
+  color: #ffffff;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 0.8rem;
+  width: fit-content;
+  min-width: 80px;
+}
+
+header button:hover {
+  background-color: #505050;
+}
+
+.audio-messages-container h3 {
+  color: #ffffff;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.pdf-download-section {
+  display: flex;
+  justify-content: center;
+  width: 90%;
+  max-width: 2000px;
+  margin: 3rem auto;
+}
+
+.pdf-link {
+  display: inline-block;
+  color: #2c2c2c;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border: 2px solid #ffffff;
+}
+
+.pdf-link:hover {
+  background-color: transparent;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}

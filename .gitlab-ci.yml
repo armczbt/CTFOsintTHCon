@@ -1,0 +1,21 @@
+variables:
+  IMAGE_NAME: ${ACR_URL}/${CI_PROJECT_PATH_SLUG}
+
+stages:
+  - build
+
+build:
+  stage: build
+  image: docker:24
+  services:
+    - name: docker:24-dind
+  variables:
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_TLS_CERTDIR: ""
+  before_script:
+    - echo "${ACR_PASSWORD}" | docker login ${ACR_URL} -u ${ACR_USER} --password-stdin
+  script:
+    - docker build --pull -t ${IMAGE_NAME}:fake-mail -f fake-mail/Dockerfile ${CI_PROJECT_DIR}/fake-mail
+    - docker push ${IMAGE_NAME}:fake-mail
+    - docker build --pull -t ${IMAGE_NAME}:m4mmoth-s-lair -f m4mmoth-s-lair/Dockerfile ${CI_PROJECT_DIR}/m4mmoth-s-lair
+    - docker push ${IMAGE_NAME}:m4mmoth-s-lair
